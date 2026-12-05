@@ -32,15 +32,14 @@
       "tls": {
         "enabled": true,
         "server_name": "speedtestmark.com",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ]
+        "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/vless-ws"
+        "path": "/vless-ws",
+        "headers": {
+          "Host": "speedtestmark.com"
+        }
       }
     },
     {
