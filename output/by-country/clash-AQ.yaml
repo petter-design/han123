@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-  server: 186.244.245.117
+- name: 🇦🇶 AQ 01 - xiaohe
+  server: 2.27.26.145
   port: 443
   udp: true
   type: vless
-  uuid: 996e64f3-33f4-4cf1-8c0b-34221c2660a2
+  uuid: 2b884bbc-5674-4360-a782-62189b5ec314
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
-    short-id: c5265be9bcd5c30c
-  servername: gateway.icloud.com
+    public-key: HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8
+    short-id: 90f9d05bf95cb335
+  servername: aq-1.global-cdn.org
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇦🇶 AQ 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇦🇶 AQ 01 - xiaohe
 rules:
 - MATCH,PROXIES
