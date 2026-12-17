@@ -28,6 +28,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
+  server: 213.156.159.89
+  port: 443
+  udp: true
+  type: vless
+  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vHJX7H9hE6KLCsy66F66z-PD7D-pRp5VgllwKMXifVc
+    short-id: d5edb85fa182f3c1
+  servername: wargaming.net
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -35,6 +48,7 @@ proxy-groups:
   - AUTO
   - 🇱🇺 卢森堡 (Luxembourg) 01 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe
+  - 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -42,5 +56,6 @@ proxy-groups:
   proxies:
   - 🇱🇺 卢森堡 (Luxembourg) 01 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe
+  - 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
 rules:
 - MATCH,PROXIES
