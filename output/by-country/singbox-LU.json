@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -27,8 +27,8 @@
     {
       "type": "vmess",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe",
-      "server": "158.173.198.6",
-      "server_port": 11371,
+      "server": "158.173.198.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -38,24 +38,16 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe",
-      "server": "213.156.159.89",
-      "server_port": 443,
-      "uuid": "12755d63-ea77-4c60-ad26-0d83ae7a2fed",
-      "flow": "xtls-rprx-vision",
+      "server": "158.173.198.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "wargaming.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "vHJX7H9hE6KLCsy66F66z-PD7D-pRp5VgllwKMXifVc",
-          "short_id": "d5edb85fa182f3c1"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
