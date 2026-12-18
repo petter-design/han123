@@ -49,7 +49,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -80,26 +80,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇬🇷 希腊 (Greece) 05 - xiaohe",
-      "server": "95.81.123.150",
-      "server_port": 8443,
-      "uuid": "3f053e97-3329-459c-bf20-d8c74ca7d03a",
-      "tls": {
-        "enabled": true,
-        "server_name": "make-academy.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs",
-          "short_id": "11fabcaec9235f38"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -107,8 +87,7 @@
         "🇬🇷 希腊 (Greece) 01 - xiaohe",
         "🇬🇷 希腊 (Greece) 02 - xiaohe",
         "🇬🇷 希腊 (Greece) 03 - xiaohe",
-        "🇬🇷 希腊 (Greece) 04 - xiaohe",
-        "🇬🇷 希腊 (Greece) 05 - xiaohe"
+        "🇬🇷 希腊 (Greece) 04 - xiaohe"
       ]
     },
     {
@@ -118,8 +97,7 @@
         "🇬🇷 希腊 (Greece) 01 - xiaohe",
         "🇬🇷 希腊 (Greece) 02 - xiaohe",
         "🇬🇷 希腊 (Greece) 03 - xiaohe",
-        "🇬🇷 希腊 (Greece) 04 - xiaohe",
-        "🇬🇷 希腊 (Greece) 05 - xiaohe"
+        "🇬🇷 希腊 (Greece) 04 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
