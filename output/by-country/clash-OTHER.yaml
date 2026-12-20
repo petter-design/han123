@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 104.21.7.133
+  server: 104.18.0.1
   port: 80
   udp: true
   type: vmess
@@ -18,7 +18,7 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
 - name: 🌐 其他地区 (Other) 02 - xiaohe
-  server: 104.18.37.116
+  server: 104.21.7.133
   port: 80
   udp: true
   type: vmess
