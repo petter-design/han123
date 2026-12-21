@@ -29,7 +29,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇬🇷 希腊 (Greece) 03 - xiaohe
-  server: 82.47.179.25
+  server: leviko-gr9798.shopingggg.ir
   port: 52014
   udp: true
   type: vless
@@ -53,7 +53,7 @@ proxies:
     public-key: biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4
     short-id: 94acb54627612d43
   servername: www.cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: ios
 proxy-groups:
 - name: PROXIES
   type: select
