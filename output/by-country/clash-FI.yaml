@@ -19,16 +19,6 @@ proxies:
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
 - name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
-  server: 95.216.27.15
-  port: 8444
-  udp: true
-  type: hysteria2
-  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: RdUhzis2KPCYxV3y
-- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
   server: 107.149.35.16
   port: 52014
   udp: true
@@ -41,7 +31,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 05 - xiaohe
+- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
   server: 107.149.35.17
   port: 1270
   udp: true
@@ -52,18 +42,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 06 - xiaohe
-  server: 107.149.35.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 07 - xiaohe
+- name: 🇫🇮 芬兰 (Finland) 05 - xiaohe
   server: 107.149.35.15
   port: 11371
   udp: true
@@ -74,21 +53,37 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 08 - xiaohe
-  server: trx.tools
+- name: 🇫🇮 芬兰 (Finland) 06 - xiaohe
+  server: 92.42.102.225
+  port: 443
+  udp: true
+  type: hysteria2
+  password: f6808c61-2b23-4285-aec6-9bb2f74dc6dd
+  sni: fn.acekai.ru
+  skip-cert-verify: true
+- name: 🇫🇮 芬兰 (Finland) 07 - xiaohe
+  server: 79.182.72.118
   port: 443
   udp: true
   type: vless
-  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
+  uuid: 5a193882-3672-41cc-aef9-bb69bf6fa353
   tls: true
-  servername: trx.tools
-  skip-cert-verify: false
+  reality-opts:
+    public-key: 5hszw5Zq3YTt9rTkwP-5Qar08BHJvxukV_GwcgxLJm4
+    short-id: 145200d3c7a89bb8
+  servername: 52ca57t.fi25.corvelin.icu
   client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/v2/partner-ddg/
-    headers:
-      Host: s677777.autokupol.ru
+- name: 🇫🇮 芬兰 (Finland) 08 - xiaohe
+  server: 107.149.35.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇫🇮 芬兰 (Finland) 09 - xiaohe
   server: 77.83.247.149
   port: 443
