@@ -12,14 +12,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇷 巴西 (Brazil) 02 - xiaohe
-  server: 103.14.27.239
+  server: 103.14.27.185
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇷 巴西 (Brazil) 03 - xiaohe
-  server: 103.14.27.185
+  server: 103.14.27.239
   port: 19999
   udp: true
   type: ss
@@ -33,7 +33,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇷 巴西 (Brazil) 05 - xiaohe
-  server: 103.14.27.207
+  server: 103.88.232.55
   port: 1270
   udp: true
   type: vmess
@@ -57,7 +57,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇧🇷 巴西 (Brazil) 07 - xiaohe
-  server: 103.88.232.55
+  server: 103.14.27.207
   port: 1270
   udp: true
   type: vmess
@@ -79,13 +79,13 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇷 巴西 (Brazil) 09 - xiaohe
-  server: 152.175.12.244
-  port: 55619
+  server: sclass-01.catcat321.com
+  port: 20114
   udp: true
   type: trojan
-  password: 3d450416-477c-4bbe-b161-8c21da04b9e4
-  sni: www.biliimg.com
-  skip-cert-verify: true
+  password: b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9
+  sni: hk.catxstar.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select

@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - xiaohe
-  server: 82.110.49.7
+  server: 82.110.49.16
   port: 52014
   udp: true
   type: vless
@@ -29,7 +29,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 03 - xiaohe
-  server: 82.110.49.16
+  server: 82.110.49.7
   port: 52014
   udp: true
   type: vless
@@ -53,28 +53,14 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 05 - xiaohe
-  server: 8.213.195.38
-  port: 31674
+  server: sclass-01.catcat321.com
+  port: 20006
   udp: true
-  type: vmess
-  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /111
+  type: trojan
+  password: b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9
+  sni: hk.catxstar.com
+  skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 06 - xiaohe
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 07 - xiaohe
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -85,7 +71,7 @@ proxies:
     path: /hag
     headers:
       Host: dqui7e5fwurxg.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 08 - xiaohe
+- name: 🇹🇭 泰国 (Thailand) 07 - xiaohe
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -96,17 +82,28 @@ proxies:
     path: /ggf
     headers:
       Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 09 - xiaohe
-  server: 13.249.74.88
+- name: 🇹🇭 泰国 (Thailand) 08 - xiaohe
+  server: aisplay.ais.co.th
   port: 80
   udp: true
   type: vless
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
   network: ws
   ws-opts:
-    path: /put
+    path: /yay
     headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
+      Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 09 - xiaohe
+  server: 8.213.195.38
+  port: 31674
+  udp: true
+  type: vmess
+  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /111
 proxy-groups:
 - name: PROXIES
   type: select
