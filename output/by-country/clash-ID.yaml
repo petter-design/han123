@@ -46,14 +46,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 05 - xiaohe
-  server: sclass-01.catcat321.com
-  port: 20172
-  udp: true
-  type: trojan
-  password: b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9
-  sni: hk.catxstar.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -63,7 +55,6 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 02 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 03 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 04 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -73,6 +64,5 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 02 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 03 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 04 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 05 - xiaohe
 rules:
 - MATCH,PROXIES

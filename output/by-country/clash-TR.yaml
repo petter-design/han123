@@ -32,8 +32,8 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇹🇷 土耳其 (Turkey) 04 - xiaohe
-  server: 168.222.66.17
-  port: 1270
+  server: 168.222.66.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -56,8 +56,8 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇹🇷 土耳其 (Turkey) 06 - xiaohe
-  server: 168.222.66.15
-  port: 11371
+  server: 168.222.66.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -67,13 +67,13 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇷 土耳其 (Turkey) 07 - xiaohe
-  server: 152.175.12.244
-  port: 55619
+  server: sclass-01.catcat321.com
+  port: 20018
   udp: true
   type: trojan
-  password: 2c9c8720-b76c-4249-a4dc-612732d6a469
-  sni: www.biliimg.com
-  skip-cert-verify: true
+  password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
+  sni: hk.catxstar.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
