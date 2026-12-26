@@ -4,32 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇱 AL 01 - xiaohe
-  server: 164.5.225.85
+- name: 🇧🇭 BH 01 - xiaohe
+  server: 38.54.2.249
   port: 443
   udp: true
   type: vless
-  uuid: fdd021cd-0d98-4fda-bcbd-3617f319c226
+  uuid: 0c2f6be2-2152-412f-8919-fb6d5ebecb33
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: oeeTbPn9yls8qtMsABLLGk43DpeA9fr-9nx6OPdwi2c
-    short-id: f1b47d22af96fe55
-  servername: b4a5cag.al1.safetunn.shop
+    public-key: AZtOSag0TsRi6PqB5a8neLmsMZf2i9yRT-CsbTBI0HI
+    short-id: 77c67b671efb02c2
+  servername: www.ubuntu.com
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 03fb56bb7dc2
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇦🇱 AL 01 - xiaohe
+  - 🇧🇭 BH 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇱 AL 01 - xiaohe
+  - 🇧🇭 BH 01 - xiaohe
 rules:
 - MATCH,PROXIES

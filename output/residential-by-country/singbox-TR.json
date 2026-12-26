@@ -5,26 +5,28 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇦🇱 AL 01 - xiaohe",
-      "server": "164.5.225.85",
-      "server_port": 443,
-      "uuid": "fdd021cd-0d98-4fda-bcbd-3617f319c226",
+      "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaohe",
+      "server": "104.17.148.22",
+      "server_port": 8443,
+      "uuid": "06f8e342-d637-490e-9cb4-f47e2a53563e",
       "tls": {
         "enabled": true,
-        "server_name": "b4a5cag.al1.safetunn.shop",
+        "server_name": "tr63.msi-tech.ir",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "oeeTbPn9yls8qtMsABLLGk43DpeA9fr-9nx6OPdwi2c",
-          "short_id": "f1b47d22af96fe55"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "03fb56bb7dc2"
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "tr63.msi-tech.ir"
+        }
       }
     },
     {
@@ -32,14 +34,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇱 AL 01 - xiaohe"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇱 AL 01 - xiaohe"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
