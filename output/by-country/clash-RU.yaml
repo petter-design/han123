@@ -12,16 +12,12 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 136.176.124.8
-  port: 1270
+  server: 130.49.189.158
+  port: 43558
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   server: 136.176.124.7
   port: 52014
@@ -36,13 +32,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
-- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
   server: 84.75.64.108
   port: 443
   udp: true
@@ -55,18 +44,18 @@ proxies:
     short-id: 44c5c40fa91e2b97
   servername: bcd707t.es21.hopnode.icu
   client-fingerprint: ''
-- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
-  server: 194.26.229.207
-  port: 4100
+- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  server: 136.176.124.8
+  port: 1270
   udp: true
-  type: vless
-  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
-  network: ws
-  ws-opts:
-    path: /v1
-    headers:
-      Host: live.ok.ru
-- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
   server: xinnusvpn.duckdns.org
   port: 8443
   udp: true
@@ -81,8 +70,8 @@ proxies:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
-  server: cdn.dobrotogether.fun
+- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  server: 91.215.42.128
   port: 443
   udp: true
   type: vless
@@ -108,7 +97,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -121,6 +109,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
 rules:
 - MATCH,PROXIES
