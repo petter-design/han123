@@ -4,100 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 01 - xiaohe",
-      "server": "129.153.71.28",
-      "server_port": 28863,
-      "uuid": "775409d5-1183-463c-8f12-e5778cbec078",
-      "tls": {
-        "enabled": true,
-        "server_name": "jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/@Marisa_kristi",
-        "headers": {
-          "Host": "jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 02 - xiaohe",
-      "server": "129.153.71.28",
-      "server_port": 28863,
-      "uuid": "7ec90e95-2de2-4e30-a647-e4a29c64f08f",
-      "tls": {
-        "enabled": true,
-        "server_name": "woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/@Marisa_kristifp=chrome",
-        "headers": {
-          "Host": "woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 03 - xiaohe",
-      "server": "129.153.71.28",
-      "server_port": 28863,
-      "uuid": "4f1f5604-a256-4432-a477-52c3dce7dded",
-      "tls": {
-        "enabled": true,
-        "server_name": "wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/@Marisa_kristi",
-        "headers": {
-          "Host": "wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 04 - xiaohe",
-      "server": "129.153.71.28",
-      "server_port": 28863,
-      "uuid": "3e956106-7f92-4cbf-bf77-715d3890fa84",
-      "tls": {
-        "enabled": true,
-        "server_name": "mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/@Marisa_kristi",
-        "headers": {
-          "Host": "mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev"
-        }
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 05 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 01 - xiaohe",
       "server": "149.88.103.207",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -105,63 +13,47 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇯🇵 日本 (Japan) 02 - xiaohe",
+      "server": "47.245.54.15",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇯🇵 日本 (Japan) 03 - xiaohe",
+      "server": "8.216.9.42",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇯🇵 日本 (Japan) 04 - xiaohe",
+      "server": "8.216.9.154",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇯🇵 日本 (Japan) 05 - xiaohe",
+      "server": "8.211.132.94",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇯🇵 日本 (Japan) 06 - xiaohe",
-      "server": "8.209.198.176",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 07 - xiaohe",
-      "server": "8.216.17.86",
-      "server_port": 6666,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 08 - xiaohe",
-      "server": "8.216.5.230",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 09 - xiaohe",
-      "server": "8.216.15.46",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 10 - xiaohe",
-      "server": "8.216.15.55",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 11 - xiaohe",
-      "server": "8.209.249.205",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 12 - xiaohe",
-      "server": "8.216.19.169",
+      "server": "8.209.222.150",
       "server_port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
       "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 13 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 07 - xiaohe",
       "server": "116.206.92.180",
       "server_port": 443,
       "uuid": "a7e26545-0fb8-4d50-94bc-3740d57a33e8",
@@ -169,15 +61,15 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 14 - xiaohe",
-      "server": "8.216.7.48",
+      "tag": "🇯🇵 日本 (Japan) 08 - xiaohe",
+      "server": "47.74.40.243",
       "server_port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 15 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 09 - xiaohe",
       "server": "8.216.9.41",
       "server_port": 5555,
       "method": "aes-256-gcm",
@@ -185,70 +77,47 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 16 - xiaohe",
-      "server": "8.216.9.15",
+      "tag": "🇯🇵 日本 (Japan) 10 - xiaohe",
+      "server": "47.74.9.21",
       "server_port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 17 - xiaohe",
-      "server": "129.153.71.28",
-      "server_port": 28863,
-      "uuid": "29eccb47-4881-4aab-863c-28bb7fdaf134",
-      "tls": {
-        "enabled": true,
-        "server_name": "3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/@Marisa_kristi",
-        "headers": {
-          "Host": "3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev"
-        }
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 18 - xiaohe",
-      "server": "82.47.148.9",
-      "server_port": 19999,
+      "tag": "🇯🇵 日本 (Japan) 11 - xiaohe",
+      "server": "8.216.3.83",
+      "server_port": 5555,
       "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "password": "123456"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 19 - xiaohe",
-      "server": "104.105.137.70",
-      "server_port": 1081,
-      "method": "chacha20-ietf-poly1305",
-      "password": "zfIzZ8ra2qDXGu9LthR1uA"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 20 - xiaohe",
-      "server": "82.47.148.27",
-      "server_port": 19999,
+      "tag": "🇯🇵 日本 (Japan) 12 - xiaohe",
+      "server": "47.245.32.129",
+      "server_port": 5555,
       "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "password": "123456"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 21 - xiaohe",
-      "server": "82.47.148.18",
-      "server_port": 19999,
+      "tag": "🇯🇵 日本 (Japan) 13 - xiaohe",
+      "server": "8.211.128.146",
+      "server_port": 5555,
       "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "password": "123456"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 22 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 14 - xiaohe",
+      "server": "8.209.199.75",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇯🇵 日本 (Japan) 15 - xiaohe",
       "server": "163.8.44.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -256,7 +125,39 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 23 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 16 - xiaohe",
+      "server": "8.209.221.183",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇯🇵 日本 (Japan) 17 - xiaohe",
+      "server": "82.47.148.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇯🇵 日本 (Japan) 18 - xiaohe",
+      "server": "47.245.40.193",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇯🇵 日本 (Japan) 19 - xiaohe",
+      "server": "8.216.17.86",
+      "server_port": 6666,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇯🇵 日本 (Japan) 20 - xiaohe",
       "server": "163.8.44.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -264,8 +165,45 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇯🇵 日本 (Japan) 21 - xiaohe",
+      "server": "104.105.137.70",
+      "server_port": 1081,
+      "method": "chacha20-ietf-poly1305",
+      "password": "zfIzZ8ra2qDXGu9LthR1uA"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇯🇵 日本 (Japan) 22 - xiaohe",
+      "server": "8.216.8.176",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 23 - xiaohe",
+      "server": "23.175.24.62",
+      "server_port": 443,
+      "uuid": "f0c9d84f-f740-4652-9ebb-d9dcca00c69f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU",
+          "short_id": "a63367d06006b716"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇯🇵 日本 (Japan) 24 - xiaohe",
-      "server": "47.91.2.13",
+      "server": "8.216.5.230",
       "server_port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
@@ -282,7 +220,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -294,21 +232,21 @@
     {
       "type": "vless",
       "tag": "🇯🇵 日本 (Japan) 26 - xiaohe",
-      "server": "116.206.93.33",
+      "server": "129.203.128.199",
       "server_port": 443,
-      "uuid": "6860a77e-bade-46f9-a014-07a9d5403e1f",
+      "uuid": "acafe29e-348d-479a-a9d5-9d711ea48f9a",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI",
-          "short_id": "9b395e284c122848"
+          "public_key": "ubIoRuyMBOwajmaR58Qid6n3OsSb_kgKhtucGHDfESM",
+          "short_id": "36e01cd1ef834218"
         }
       }
     },
@@ -334,8 +272,41 @@
       }
     },
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇯🇵 日本 (Japan) 28 - xiaohe",
+      "server": "8.209.253.145",
+      "server_port": 16888,
+      "password": "Qgzr9bt3Mk1I7JBPePZa1Q==",
+      "tls": {
+        "enabled": true,
+        "server_name": "8.209.253.145",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 29 - xiaohe",
+      "server": "116.206.93.33",
+      "server_port": 443,
+      "uuid": "6860a77e-bade-46f9-a014-07a9d5403e1f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI",
+          "short_id": "9b395e284c122848"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 30 - xiaohe",
       "server": "140.245.91.236",
       "server_port": 52923,
       "uuid": "f6c628d0-209d-48cd-bf99-627e96138b8e",
@@ -345,159 +316,23 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 29 - xiaohe",
-      "server": "31.76.91.98",
-      "server_port": 443,
-      "uuid": "7072eeba-94fd-4fb3-92f2-a4506dd84cd8",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "fuji.etherhub.cc",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg",
-          "short_id": "bd6f67b6b2152b45"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 30 - xiaohe",
-      "server": "35.213.73.162",
-      "server_port": 8443,
-      "uuid": "42fef488-b331-4982-9ac3-5fd7c99488e4",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "6UNSN4hLXOl_meGB4VbOLvV8MdrJex-UqTrfQ2iT2xY",
-          "short_id": "a93c74ba2bd41e5f"
-        }
-      }
-    },
-    {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇯🇵 日本 (Japan) 31 - xiaohe",
-      "server": "37.120.222.70",
-      "server_port": 8082,
-      "uuid": "59c3c1c7-62d0-4707-9d67-5ff9c008591c",
-      "tls": {
-        "enabled": true,
-        "server_name": "c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/@Marisa_kristi",
-        "headers": {
-          "Host": "c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 32 - xiaohe",
-      "server": "158.101.151.157",
-      "server_port": 443,
-      "uuid": "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8",
-          "short_id": "684c7531e599dec0"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 33 - xiaohe",
-      "server": "129.225.236.29",
-      "server_port": 26965,
-      "uuid": "8a2fb1ed-0a9f-4de4-b16e-41c6014db025",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm",
-        "headers": {
-          "Host": "www.bing.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 34 - xiaohe",
       "server": "168.138.43.75",
       "server_port": 80,
       "uuid": "11c3627f-31e8-4695-dfbd-34076e2f1f5d",
       "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/cctv13.m3u8"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 35 - xiaohe",
-      "server": "79.137.199.52",
-      "server_port": 21,
-      "uuid": "763e2ddd-c830-4f4f-801c-f6f2c3418d4f",
-      "tls": {
-        "enabled": true,
-        "server_name": "bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/@Marisa_kristi",
+        "path": "/cctv13.m3u8",
         "headers": {
-          "Host": "bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 36 - xiaohe",
-      "server": "129.225.213.140",
-      "server_port": 2095,
-      "uuid": "e6812c30-39d1-486c-9f43-93a18141c120",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/e6812c30-39d1-486c-9f43-93a18141c120-vm",
-        "headers": {
-          "Host": "www.bing.com"
+          "Host": "jp01.a0a.xyz"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 37 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 32 - xiaohe",
       "server": "161.33.59.19",
       "server_port": 443,
       "uuid": "bf6f8771-654f-4072-a1c9-dadb3b36da56",
@@ -518,65 +353,78 @@
     },
     {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 38 - xiaohe",
-      "server": "103.137.215.121",
-      "server_port": 443,
-      "uuid": "7d68db13-75fc-4b2f-a2c6-e4923dc3d308",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA",
-          "short_id": "9de0781494911ff3"
+      "tag": "🇯🇵 日本 (Japan) 33 - xiaohe",
+      "server": "132.145.119.56",
+      "server_port": 21467,
+      "uuid": "551bfb4b-7658-4126-a79b-4da0e11e9c92",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "132.145.119.56"
         }
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 39 - xiaohe",
-      "server": "8.209.196.11",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
+      "type": "hysteria2",
+      "tag": "🇯🇵 日本 (Japan) 34 - xiaohe",
+      "server": "129.225.181.46",
+      "server_port": 8443,
+      "password": "oracle_hy2_pass_2026",
+      "tls": {
+        "enabled": true,
+        "server_name": "off%252525252cjp",
+        "insecure": true
+      }
     },
     {
       "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 40 - xiaohe",
-      "server": "dog-jp.kunlun01dns.com",
-      "server_port": 21014,
-      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
-      "security": "auto"
+      "tag": "🇯🇵 日本 (Japan) 35 - xiaohe",
+      "server": "129.225.236.29",
+      "server_port": 26965,
+      "uuid": "8a2fb1ed-0a9f-4de4-b16e-41c6014db025",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm",
+        "headers": {
+          "Host": "www.bing.com"
+        }
+      }
     },
     {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 41 - xiaohe",
-      "server": "82.47.148.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 36 - xiaohe",
+      "server": "161.33.20.255",
+      "server_port": 8880,
+      "uuid": "e0856508-d693-450a-a099-455091dc4f25",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "e0856508-d693-450a-a099-455091dc4f25-vm",
+        "headers": {
+          "Host": "161.33.20.255"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 37 - xiaohe",
+      "server": "129.225.213.140",
+      "server_port": 2095,
+      "uuid": "e6812c30-39d1-486c-9f43-93a18141c120",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/e6812c30-39d1-486c-9f43-93a18141c120-vm",
+        "headers": {
+          "Host": "www.bing.com"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 42 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 38 - xiaohe",
       "server": "129.225.216.246",
       "server_port": 2053,
       "uuid": "bbeb1d86-f4a6-46c3-adcb-e67290d95ad7",
@@ -597,133 +445,70 @@
     },
     {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 43 - xiaohe",
-      "server": "5.9.117.252",
-      "server_port": 4433,
-      "uuid": "ef286b0e-21ed-4e2b-9110-e2ddc7627892",
+      "tag": "🇯🇵 日本 (Japan) 39 - xiaohe",
+      "server": "158.101.151.157",
+      "server_port": 443,
+      "uuid": "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev",
-        "insecure": false,
+        "server_name": "www.microsoft.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8",
+          "short_id": "684c7531e599dec0"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/@Marisa_kristi",
-        "headers": {
-          "Host": "9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 44 - xiaohe",
-      "server": "82.47.148.26",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
       }
     },
     {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 45 - xiaohe",
-      "server": "5.75.195.83",
-      "server_port": 56879,
-      "uuid": "f8847ac2-e586-400f-841b-00081ea4592e",
+      "tag": "🇯🇵 日本 (Japan) 40 - xiaohe",
+      "server": "103.137.215.121",
+      "server_port": 443,
+      "uuid": "7d68db13-75fc-4b2f-a2c6-e4923dc3d308",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev",
-        "insecure": false,
+        "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA",
+          "short_id": "9de0781494911ff3"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/@Marisa_kristi",
-        "headers": {
-          "Host": "9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 46 - xiaohe",
-      "server": "82.47.148.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 47 - xiaohe",
-      "server": "82.47.148.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 48 - xiaohe",
-      "server": "161.33.20.255",
-      "server_port": 8880,
-      "uuid": "e0856508-d693-450a-a099-455091dc4f25",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "e0856508-d693-450a-a099-455091dc4f25-vm",
-        "headers": {
-          "Host": "161.33.20.255"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 49 - xiaohe",
-      "server": "82.47.148.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 50 - xiaohe",
-      "server": "82.47.148.24",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
       }
     },
     {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 51 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 41 - xiaohe",
+      "server": "31.76.91.98",
+      "server_port": 443,
+      "uuid": "7072eeba-94fd-4fb3-92f2-a4506dd84cd8",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fuji.etherhub.cc",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg",
+          "short_id": "bd6f67b6b2152b45"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 42 - xiaohe",
       "server": "82.47.148.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -744,257 +529,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 52 - xiaohe",
-      "server": "163.8.44.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 53 - xiaohe",
-      "server": "82.47.148.33",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 54 - xiaohe",
-      "server": "109.120.155.155",
-      "server_port": 444,
-      "uuid": "99ab6748-3d57-4562-9451-843c15960b9b",
-      "tls": {
-        "enabled": true,
-        "server_name": "ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/@Marisa_kristi",
-        "headers": {
-          "Host": "ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇯🇵 日本 (Japan) 55 - xiaohe",
-      "server": "129.225.181.46",
-      "server_port": 8443,
-      "password": "oracle_hy2_pass_2026",
-      "tls": {
-        "enabled": true,
-        "server_name": "bing.com,jp,jp,jp",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 56 - xiaohe",
-      "server": "129.203.128.199",
-      "server_port": 443,
-      "uuid": "acafe29e-348d-479a-a9d5-9d711ea48f9a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "ubIoRuyMBOwajmaR58Qid6n3OsSb_kgKhtucGHDfESM",
-          "short_id": "36e01cd1ef834218"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 57 - xiaohe",
-      "server": "38.174.216.225",
-      "server_port": 443,
-      "uuid": "93c16a77-d75a-4987-bacc-24970f5c77d2",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "IRJYkieZA_FjjWfDCiDltkn7owydZAc4pDzAl47ZXBs",
-          "short_id": "e55ea1f5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 58 - xiaohe",
-      "server": "89.22.224.146",
-      "server_port": 43788,
-      "uuid": "6fbd9bd1-ccd4-4e2f-a918-a0f871965763",
-      "tls": {
-        "enabled": true,
-        "server_name": "ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/@Marisa_kristi",
-        "headers": {
-          "Host": "ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 59 - xiaohe",
-      "server": "203.137.165.164",
-      "server_port": 57554,
-      "uuid": "e5b2a063-a114-4bd0-802d-b2da1fe1d1da",
-      "tls": {
-        "enabled": true,
-        "server_name": "9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/@Marisa_kristi",
-        "headers": {
-          "Host": "9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 60 - xiaohe",
-      "server": "132.145.119.56",
-      "server_port": 21467,
-      "uuid": "551bfb4b-7658-4126-a79b-4da0e11e9c92",
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 61 - xiaohe",
-      "server": "node2.565651.xyz",
-      "server_port": 22,
-      "uuid": "5fdf9447-06e8-46a9-9cd2-67e949f32f17",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4",
-          "short_id": "814461672b42cf54"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 62 - xiaohe",
-      "server": "82.47.148.35",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 63 - xiaohe",
-      "server": "82.47.148.25",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇯🇵 日本 (Japan) 64 - xiaohe",
-      "server": "80.47.65.180",
-      "server_port": 8444,
-      "password": "Gp_3f5799b6cc30da706bc4d9e4",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.bing.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 65 - xiaohe",
-      "server": "45.77.241.190",
-      "server_port": 8441,
-      "uuid": "3011e40c-228f-4f2e-9dbf-5b256887e071",
-      "tls": {
-        "enabled": true,
-        "server_name": "jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/@Marisa_kristi",
-        "headers": {
-          "Host": "jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 66 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 43 - xiaohe",
       "server": "82.47.148.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -1007,7 +542,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 67 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 44 - xiaohe",
       "server": "163.8.44.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -1019,29 +554,89 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 45 - xiaohe",
+      "server": "82.47.148.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 46 - xiaohe",
+      "server": "163.8.44.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 68 - xiaohe",
-      "server": "82.47.148.34",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tag": "🇯🇵 日本 (Japan) 47 - xiaohe",
+      "server": "43.167.222.161",
+      "server_port": 8443,
+      "uuid": "cc3e05f7-7971-4e82-bf03-f02feee5bb56",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
+          "public_key": "mXhU1DPXD32ff2fenSVr87c-SvWcbXgdaPNVoNMT8AY",
+          "short_id": "0123456789abcdef"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 69 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 48 - xiaohe",
+      "server": "54.150.156.5",
+      "server_port": 443,
+      "uuid": "bcb0dae5-c1b5-4b81-b703-71ea3566ba9e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "QMcP5Hzu_two9Hs4gfozn0uB-JugKQnEyrJ_iQD1GFU",
+          "short_id": "e66de2a1721ef7a5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 49 - xiaohe",
+      "server": "82.47.148.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 50 - xiaohe",
       "server": "96.62.214.20",
       "server_port": 443,
       "uuid": "de992a29-f171-457c-9ef3-ee6c74c55097",
@@ -1062,18 +657,159 @@
     },
     {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 70 - xiaohe",
-      "server": "45.129.8.204",
+      "tag": "🇯🇵 日本 (Japan) 51 - xiaohe",
+      "server": "139.162.91.182",
+      "server_port": 443,
+      "uuid": "b4ec7f6b-b41e-4018-9f76-19204e138db9",
+      "tls": {
+        "enabled": true,
+        "server_name": "itunes.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU",
+          "short_id": "db1a5f5e"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "itunes.apple.com"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 52 - xiaohe",
+      "server": "82.47.148.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 53 - xiaohe",
+      "server": "35.213.73.162",
+      "server_port": 8443,
+      "uuid": "42fef488-b331-4982-9ac3-5fd7c99488e4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "6UNSN4hLXOl_meGB4VbOLvV8MdrJex-UqTrfQ2iT2xY",
+          "short_id": "a93c74ba2bd41e5f"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 54 - xiaohe",
+      "server": "38.174.216.225",
+      "server_port": 443,
+      "uuid": "93c16a77-d75a-4987-bacc-24970f5c77d2",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "IRJYkieZA_FjjWfDCiDltkn7owydZAc4pDzAl47ZXBs",
+          "short_id": "e55ea1f5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 55 - xiaohe",
+      "server": "node2.565651.xyz",
+      "server_port": 22,
+      "uuid": "5fdf9447-06e8-46a9-9cd2-67e949f32f17",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4",
+          "short_id": "814461672b42cf54"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 56 - xiaohe",
+      "server": "34.104.131.103",
+      "server_port": 443,
+      "uuid": "a680d952-9401-455b-a1c6-a07ff5946b89",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "p8IZlEkguVR3nbhMaRapdPJG9iDVMAJEWjBiwgczu00",
+          "short_id": "52e306c2"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 57 - xiaohe",
+      "server": "216.144.233.50",
+      "server_port": 23103,
+      "uuid": "1b777abb-e104-408e-b2a0-db3a38f433e4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw",
+          "short_id": "68fe8b46be07cec2"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 58 - xiaohe",
+      "server": "188.114.97.6",
       "server_port": 443,
       "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
       "tls": {
         "enabled": true,
         "server_name": "jp3.yohototo.top",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "ws",
@@ -1084,44 +820,49 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 71 - xiaohe",
-      "server": "8.216.9.142",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 72 - xiaohe",
-      "server": "8.211.128.146",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 73 - xiaohe",
-      "server": "47.91.15.175",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "trojan",
-      "tag": "🇯🇵 日本 (Japan) 74 - xiaohe",
-      "server": "193.123.160.109",
-      "server_port": 8443,
-      "password": "F3NzMNuYnG7akU2mSlBY",
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 59 - xiaohe",
+      "server": "82.47.148.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "193.123.160.109",
-        "insecure": true,
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇯🇵 日本 (Japan) 60 - xiaohe",
+      "server": "8.216.7.48",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇯🇵 日本 (Japan) 61 - xiaohe",
+      "server": "8.216.15.55",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇯🇵 日本 (Japan) 62 - xiaohe",
+      "server": "8.216.0.168",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
     },
     {
       "type": "selector",
@@ -1189,19 +930,7 @@
         "🇯🇵 日本 (Japan) 59 - xiaohe",
         "🇯🇵 日本 (Japan) 60 - xiaohe",
         "🇯🇵 日本 (Japan) 61 - xiaohe",
-        "🇯🇵 日本 (Japan) 62 - xiaohe",
-        "🇯🇵 日本 (Japan) 63 - xiaohe",
-        "🇯🇵 日本 (Japan) 64 - xiaohe",
-        "🇯🇵 日本 (Japan) 65 - xiaohe",
-        "🇯🇵 日本 (Japan) 66 - xiaohe",
-        "🇯🇵 日本 (Japan) 67 - xiaohe",
-        "🇯🇵 日本 (Japan) 68 - xiaohe",
-        "🇯🇵 日本 (Japan) 69 - xiaohe",
-        "🇯🇵 日本 (Japan) 70 - xiaohe",
-        "🇯🇵 日本 (Japan) 71 - xiaohe",
-        "🇯🇵 日本 (Japan) 72 - xiaohe",
-        "🇯🇵 日本 (Japan) 73 - xiaohe",
-        "🇯🇵 日本 (Japan) 74 - xiaohe"
+        "🇯🇵 日本 (Japan) 62 - xiaohe"
       ]
     },
     {
@@ -1269,19 +998,7 @@
         "🇯🇵 日本 (Japan) 59 - xiaohe",
         "🇯🇵 日本 (Japan) 60 - xiaohe",
         "🇯🇵 日本 (Japan) 61 - xiaohe",
-        "🇯🇵 日本 (Japan) 62 - xiaohe",
-        "🇯🇵 日本 (Japan) 63 - xiaohe",
-        "🇯🇵 日本 (Japan) 64 - xiaohe",
-        "🇯🇵 日本 (Japan) 65 - xiaohe",
-        "🇯🇵 日本 (Japan) 66 - xiaohe",
-        "🇯🇵 日本 (Japan) 67 - xiaohe",
-        "🇯🇵 日本 (Japan) 68 - xiaohe",
-        "🇯🇵 日本 (Japan) 69 - xiaohe",
-        "🇯🇵 日本 (Japan) 70 - xiaohe",
-        "🇯🇵 日本 (Japan) 71 - xiaohe",
-        "🇯🇵 日本 (Japan) 72 - xiaohe",
-        "🇯🇵 日本 (Japan) 73 - xiaohe",
-        "🇯🇵 日本 (Japan) 74 - xiaohe"
+        "🇯🇵 日本 (Japan) 62 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
